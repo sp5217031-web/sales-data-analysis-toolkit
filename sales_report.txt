@@ -1,0 +1,54 @@
+================================================================
+                    SALES PERFORMANCE REPORT                    
+================================================================
+Generated : 2026-12-05T23:42:45
+Source    : C:\Users\Saniya\pythonproject\sample_data
+Records   : 11 loaded, 4 skipped
+
+OVERVIEW
+----------------------------------------------------------------
+Total revenue                     $14,333.04
+Total orders                              11
+Units sold                                69
+Average order value                $1,303.00
+Period                  2024-01-05 to 2024-03-29
+
+TOP PRODUCTS BY REVENUE
+----------------------------------------------------------------
+#   Product                        Units         Revenue
+1   Laptop                            11       $9,899.89
+2   Monitor                            9       $2,245.50
+3   Standing Desk                      2         $900.00
+4   USB Hub                           35         $699.65
+5   Keyboard                          12         $588.00
+
+SALESPERSON PERFORMANCE
+----------------------------------------------------------------
+Name                Orders   Units         Revenue    Share
+Alice                    4      14       $8,046.43    56.1%
+Carol                    4      31       $4,999.71    34.9%
+Bob                      3      24       $1,286.90     9.0%
+
+MONTHLY REVENUE & MONTH-OVER-MONTH GROWTH
+----------------------------------------------------------------
+Month       Orders           Revenue      MoM growth
+2024-01          4         $3,648.37             n/a
+2024-02          3         $4,285.97          +17.5%
+2024-03          4         $6,398.70          +49.3%
+
+LATEST 5 TRANSACTIONS
+----------------------------------------------------------------
+2024-03-29 10:05  Standing Desk         Carol          $900.00
+2024-03-18 16:30  Monitor               Bob            $499.00
+2024-03-11 14:02  Laptop                Alice        $4,499.95
+2024-03-02 09:15  USB Hub               Carol          $499.75
+2024-02-20 00:00  Keyboard              Bob            $588.00
+
+DATA QUALITY NOTES
+----------------------------------------------------------------
+  01_sales_jan.csv:6: non-numeric quantity/price (could not convert string to float: 'abc')
+  02_sales_feb.json[4]: duplicate transaction id 'T001'
+  02_sales_feb.json[5]: unrecognised date 'not-a-date'
+  03_sales_mar.log:6: malformed log line
+
+================================================================

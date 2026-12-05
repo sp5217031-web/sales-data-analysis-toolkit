@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-05T23:42:45",
+  "overview": {
+    "total_revenue": 14333.04,
+    "total_orders": 11,
+    "total_units": 69,
+    "average_order_value": 1303.0,
+    "first_sale": "2024-01-05",
+    "last_sale": "2024-03-29"
+  },
+  "top_products_by_revenue": [
+    {
+      "product": "Laptop",
+      "revenue": 9899.89,
+      "units": 11
+    },
+    {
+      "product": "Monitor",
+      "revenue": 2245.5,
+      "units": 9
+    },
+    {
+      "product": "Standing Desk",
+      "revenue": 900.0,
+      "units": 2
+    },
+    {
+      "product": "USB Hub",
+      "revenue": 699.65,
+      "units": 35
+    },
+    {
+      "product": "Keyboard",
+      "revenue": 588.0,
+      "units": 12
+    }
+  ],
+  "top_products_by_units": [
+    {
+      "product": "USB Hub",
+      "units": 35
+    },
+    {
+      "product": "Keyboard",
+      "units": 12
+    },
+    {
+      "product": "Laptop",
+      "units": 11
+    },
+    {
+      "product": "Monitor",
+      "units": 9
+    },
+    {
+      "product": "Standing Desk",
+      "units": 2
+    }
+  ],
+  "salesperson_performance": [
+    {
+      "salesperson": "Alice",
+      "revenue": 8046.43,
+      "orders": 4,
+      "units": 14,
+      "share_pct": 56.1
+    },
+    {
+      "salesperson": "Carol",
+      "revenue": 4999.71,
+      "orders": 4,
+      "units": 31,
+      "share_pct": 34.9
+    },
+    {
+      "salesperson": "Bob",
+      "revenue": 1286.9,
+      "orders": 3,
+      "units": 24,
+      "share_pct": 9.0
+    }
+  ],
+  "monthly_revenue": [
+    {
+      "month": "2024-01",
+      "revenue": 3648.37,
+      "growth_pct": null,
+      "orders": 4
+    },
+    {
+      "month": "2024-02",
+      "revenue": 4285.97,
+      "growth_pct": 17.48,
+      "orders": 3
+    },
+    {
+      "month": "2024-03",
+      "revenue": 6398.7,
+      "growth_pct": 49.29,
+      "orders": 4
+    }
+  ],
+  "recent_transactions": [
+    {
+      "date": "2024-03-29 10:05:30",
+      "product": "Standing Desk",
+      "salesperson": "Carol",
+      "revenue": 900.0
+    },
+    {
+      "date": "2024-03-18 16:30:00",
+      "product": "Monitor",
+      "salesperson": "Bob",
+      "revenue": 499.0
+    },
+    {
+      "date": "2024-03-11 14:02:45",
+      "product": "Laptop",
+      "salesperson": "Alice",
+      "revenue": 4499.95
+    },
+    {
+      "date": "2024-03-02 09:15:00",
+      "product": "USB Hub",
+      "salesperson": "Carol",
+      "revenue": 499.75
+    },
+    {
+      "date": "2024-02-20 00:00:00",
+      "product": "Keyboard",
+      "salesperson": "Bob",
+      "revenue": 588.0
+    }
+  ],
+  "data_quality": {
+    "files_read": {
+      "01_sales_jan.csv": 4,
+      "02_sales_feb.json": 3,
+      "03_sales_mar.log": 4
+    },
+    "skipped_records": [
+      {
+        "location": "01_sales_jan.csv:6",
+        "reason": "non-numeric quantity/price (could not convert string to float: 'abc')"
+      },
+      {
+        "location": "02_sales_feb.json[4]",
+        "reason": "duplicate transaction id 'T001'"
+      },
+      {
+        "location": "02_sales_feb.json[5]",
+        "reason": "unrecognised date 'not-a-date'"
+      },
+      {
+        "location": "03_sales_mar.log:6",
+        "reason": "malformed log line"
+      }
+    ]
+  }
+}

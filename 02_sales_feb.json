@@ -1,0 +1,7 @@
+{"sales": [
+  {"transaction_id": "T006", "date": "2024-02-03", "product": "Laptop", "rep": "Carol", "qty": 3, "price": 899.99},
+  {"transaction_id": "T007", "date": "02/14/2024", "product": "Monitor", "rep": "Alice", "qty": 4, "price": 249.50},
+  {"transaction_id": "T008", "date": "2024-02-20", "product": "Keyboard", "rep": "Bob", "qty": 12, "price": 49.00},
+  {"transaction_id": "T001", "date": "2024-02-21", "product": "Laptop", "rep": "Bob", "qty": 1, "price": 899.99},
+  {"transaction_id": "T009", "date": "not-a-date", "product": "Mouse", "rep": "Bob", "qty": 1, "price": 15.00}
+]}

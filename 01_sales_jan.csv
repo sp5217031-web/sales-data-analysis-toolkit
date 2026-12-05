@@ -1,0 +1,6 @@
+id,date,product,salesperson,quantity,unit_price
+T001,2024-01-05,Laptop,Alice,2,899.99
+T002,2024-01-12,USB Hub,Bob,10,19.99
+T003,2024-01-20,Monitor,Alice,3,249.50
+T004,2024-01-25,Laptop,Carol,1,899.99
+T005,2024-01-28,Keyboard,Bob,abc,49.00
